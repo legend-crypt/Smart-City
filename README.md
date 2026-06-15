@@ -86,12 +86,7 @@ TorchScript was chosen over ONNX because PyTorch eager-mode INT8 models (from `t
 | `smart-city.ipynb`             | Main notebook — all experiments                           |
 | `utils.py`                     | Model definition, training loop, evaluation, benchmarking |
 | `street_classifier_weights.pt` | Pre-trained FP32 weights (starting point)                 |
-| `best_model.pt`                | Best checkpoint saved during QAT fine-tuning              |
-| `fine_tuned_qat_model.pt`      | Final QAT model before INT8 conversion                    |
-| `quantized_int8_model.pt`      | Converted INT8 model state dict                           |
 | `base_model_weights.pt`        | FP32 weights for size comparison                          |
-| `int8_model_weights.pt`        | INT8 weights for size comparison                          |
-| `model_scripted.pt`            | TorchScript-serialized model (generated on run)           |
 
 ## Requirements
 
